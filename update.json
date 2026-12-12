@@ -1,6 +1,6 @@
 {
-  "versionName": "1.7",
-  "versionCode": 8,
+  "versionName": "1.9",
+  "versionCode": 10,
   "apkUrl": "https://github.com/jhawley1022-pixel/SLATE-TV/releases/latest/download/slate.apk",
-  "notes": "26 background options"
+  "notes": "Weather, Slate Wall background, new wordmark and icon, rectangular tiles, Settings cleanup"
 }
