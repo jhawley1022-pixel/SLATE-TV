@@ -1,6 +1,6 @@
 {
-  "versionName": "1.12",
-  "versionCode": 13,
+  "versionName": "1.13",
+  "versionCode": 14,
   "apkUrl": "https://github.com/jhawley1022-pixel/SLATE-TV/releases/latest/download/slate.apk",
-  "notes": "Fix tile moving crash and freeze"
+  "notes": "Menu fix, tile styles, Settings gear up top"
 }
