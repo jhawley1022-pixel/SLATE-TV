@@ -1,6 +1,6 @@
 {
-  "versionName": "1.9",
-  "versionCode": 10,
+  "versionName": "1.10",
+  "versionCode": 11,
   "apkUrl": "https://github.com/jhawley1022-pixel/SLATE-TV/releases/latest/download/slate.apk",
-  "notes": "Weather, Slate Wall background, new wordmark and icon, rectangular tiles, Settings cleanup"
+  "notes": "Uniform tiles, fixed tile moving, DuckDuckGo selector, transparent Projectivy-style Settings"
 }
