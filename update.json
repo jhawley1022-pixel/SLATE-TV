@@ -1,6 +1,6 @@
 {
-  "versionName": "1.21",
-  "versionCode": 22,
+  "versionName": "1.22",
+  "versionCode": 23,
   "apkUrl": "https://github.com/jhawley1022-pixel/SLATE-TV/releases/latest/download/slate.apk",
-  "notes": "Fresh Fire TV tile with the stone SLATE banner"
+  "notes": "Developer Tools moves to Settings; duplicate apps like Prime Video show once"
 }
