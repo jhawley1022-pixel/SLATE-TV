@@ -1,6 +1,6 @@
 {
-  "versionName": "1.23",
-  "versionCode": 24,
+  "versionName": "1.24",
+  "versionCode": 25,
   "apkUrl": "https://github.com/jhawley1022-pixel/SLATE-TV/releases/latest/download/slate.apk",
-  "notes": "Smaller Favorites tiles; one small Settings gear below SLATE"
+  "notes": "Developer Tools hides from home; Prime Video shows once"
 }
