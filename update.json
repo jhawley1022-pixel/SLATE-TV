@@ -1,6 +1,6 @@
 {
-  "versionName": "1.25",
-  "versionCode": 26,
+  "versionName": "1.26",
+  "versionCode": 27,
   "apkUrl": "https://github.com/jhawley1022-pixel/SLATE-TV/releases/latest/download/slate.apk",
-  "notes": "Slate Guide prototype: Pluto plays in Slate; Sling/Peacock open apps"
+  "notes": "Guide OK fixed; toolbar fits; Favorites fixed"
 }
