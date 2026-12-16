@@ -1,6 +1,6 @@
 {
-  "versionName": "1.27",
-  "versionCode": 28,
+  "versionName": "1.28",
+  "versionCode": 29,
   "apkUrl": "https://github.com/jhawley1022-pixel/SLATE-TV/releases/latest/download/slate.apk",
-  "notes": "Guide/Browser/Fire icons fully visible; Prime Video launch fixed"
+  "notes": "Prime Video opens; top tile border fixed; About cleaned up"
 }
