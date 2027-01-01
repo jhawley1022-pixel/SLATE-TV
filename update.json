@@ -1,6 +1,6 @@
 {
-  "versionName": "1.31",
-  "versionCode": 32,
+  "versionName": "1.32",
+  "versionCode": 33,
   "apkUrl": "https://github.com/jhawley1022-pixel/SLATE-TV/releases/latest/download/slate.apk",
-  "notes": "Guide opens Fire TV Channel Guide route fix (never Fire home); Slate guide channel tuning test; launch-link and Fire guide route diagnostics."
+  "notes": "Fire TV guide alternate doors (GuideWrapper/EPG/guide/tune/player) with permission diagnostics; never Fire home."
 }
