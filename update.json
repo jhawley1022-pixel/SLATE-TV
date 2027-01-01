@@ -1,6 +1,6 @@
 {
-  "versionName": "1.29",
-  "versionCode": 30,
+  "versionName": "1.30",
+  "versionCode": 31,
   "apkUrl": "https://github.com/jhawley1022-pixel/SLATE-TV/releases/latest/download/slate.apk",
-  "notes": "Guide settings: add/remove guide sources in Settings → Guide; Slate tries to pull synced Fire TV guide channels first; Pluto can be turned fully off."
+  "notes": "Guide opens choice (Slate guide or Fire TV guide); deeper Fire guide source check; removed sources no longer display in Slate."
 }
