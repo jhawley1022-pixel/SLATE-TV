@@ -1,6 +1,6 @@
 {
-  "versionName": "1.32",
-  "versionCode": 33,
+  "versionName": "1.33",
+  "versionCode": 34,
   "apkUrl": "https://github.com/jhawley1022-pixel/SLATE-TV/releases/latest/download/slate.apk",
-  "notes": "Fire TV guide alternate doors (GuideWrapper/EPG/guide/tune/player) with permission diagnostics; never Fire home."
+  "notes": "Fire guide door tester rows; ceviche probe; Slate guide unchanged."
 }
